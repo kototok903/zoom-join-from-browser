@@ -8,6 +8,8 @@ When you open a Zoom meeting link, Zoom shows a "Join from Zoom Workplace app" b
 
 This extension adds a "Join from Browser" button right away, so you can join meetings in your browser with one click.
 
+<img width="600" alt="CleanShot 2026-01-19 at 11 12 53@2x" src="https://github.com/user-attachments/assets/57b8cdef-afc3-4acf-8bd1-5917934d47d3" />
+
 ## Installation
 
 1. Download or clone this repository
