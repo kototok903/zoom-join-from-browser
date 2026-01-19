@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "\"Join from Browser\" Button for Zoom",
+  "version": "1.0",
+  "description": "Adds a visible \"Join from Browser\" button on Zoom join meeting pages.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://zoom.us/j/*",
+        "https://*.zoom.us/j/*",
+        "https://zoom.com/j/*",
+        "https://*.zoom.com/j/*",
+        "https://zoomgov.com/j/*",
+        "https://*.zoomgov.com/j/*",
+        "https://zoomconnector.com/j/*",
+        "https://*.zoomconnector.com/j/*",
+        "https://zoom.com.cn/j/*",
+        "https://*.zoom.com.cn/j/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
